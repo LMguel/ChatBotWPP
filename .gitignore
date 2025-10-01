@@ -1,0 +1,52 @@
+# Arquivos e diretórios a serem ignorados
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Ambiente virtual
+.venv/
+venv/
+ENV/
+env/
+
+# Banco de dados local (opcional - remova se quiser versionar)
+agendamentos.db
+
+# Logs (opcional - remova se quiser versionar)
+*.log
+
+# Credenciais sensíveis
+.env
+credentials.json
+token.pickle
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+
+# Arquivos temporários
+*.tmp
+*.temp

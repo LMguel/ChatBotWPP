@@ -1,0 +1,13 @@
+# Dependências para o sistema de agendamento
+fastapi==0.104.1
+uvicorn==0.24.0
+psycopg2-binary==2.9.7
+twilio==8.10.0
+openai==0.28.1
+pytz==2023.3
+pytest==7.4.3
+pytest-asyncio==0.21.1
+pytest-mock==3.12.0
+httpx==0.25.2
+python-multipart==0.0.6
+requests==2.31.0
